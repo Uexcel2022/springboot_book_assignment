@@ -1,20 +1,20 @@
 package com.uexcel.assigment.book.service;
 
-import com.uexcel.assigment.book.dto.BookDto;
+import com.uexcel.assigment.book.dto.BookDTO;
 
 import java.util.List;
 
 public interface BookService {
- BookDto getBook(String isbn);
+ BookDTO getBook(String isbn);
 
- List<BookDto> getAllBooks();
+ List<BookDTO> getAllBooks();
 
- BookDto createBook(BookDto bookDto);
+ BookDTO createBook(BookDTO bookDto);
 
- void updateBook(BookDto bookDto,String isbn);
+ void updateBook(BookDTO bookDto, String isbn);
 
  void deleteBook(String isbn);
 
- List<BookDto> getBooksByAuthor(String author);
+ List<BookDTO> getBooksByAuthor(String authorName);
 
 }

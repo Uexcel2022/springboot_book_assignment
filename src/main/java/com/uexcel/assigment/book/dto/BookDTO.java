@@ -2,7 +2,7 @@ package com.uexcel.assigment.book.dto;
 import lombok.Data;
 
 @Data
-public class BookDto {
+public class BookDTO {
     private String bookTitle;
     private String authors;
     private String publisher;

@@ -29,6 +29,18 @@ public class GlobalExceptionHandler {
         );
     }
 
+    @ExceptionHandler(BookISBNMismatchException.class)
+    public ResponseEntity<DetailErrorResponse> bookISBNMismatchException(
+            BookISBNMismatchException ex, WebRequest webRequest) {
+        return new ResponseEntity<>(
+                new DetailErrorResponse( getTime(),StatusCode.BAD_REQUEST, ex.getMessage(),
+                        webRequest.getDescription(false).split("=")[1]
+                ),
+
+                HttpStatus.BAD_REQUEST
+        );
+    }
+
     @ExceptionHandler(BooKISBAlreadyExist.class)
     public ResponseEntity<DetailErrorResponse> booKISBAlreadyExistOnPostAndPut(
             BooKISBAlreadyExist ex, WebRequest webRequest) {
