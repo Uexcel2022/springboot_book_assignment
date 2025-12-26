@@ -5,6 +5,7 @@ import com.uexcel.assigment.book.service.impl.BookServiceImpl;
 import lombok.AllArgsConstructor;
 import org.springframework.http.HttpMethod;
 import org.springframework.http.HttpStatus;
+import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.servlet.support.ServletUriComponentsBuilder;
@@ -14,7 +15,7 @@ import java.util.List;
 
 @RestController
 @AllArgsConstructor
-@RequestMapping(value = "/api/v1/books",produces = "application/json")
+@RequestMapping(value = "/api/v1/books",produces = MediaType.APPLICATION_JSON_VALUE)
 public class BookController {
     private BookServiceImpl bookServiceImpl;
 
