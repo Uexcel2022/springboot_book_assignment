@@ -19,7 +19,7 @@ public class BookServiceImpl implements BookService {
     private BookRepository bookRepository;
     /**
      * @param isbn
-     * @return
+     * @return BootDTO
      */
     @Override
     public BookDTO getBook(String isbn) {
@@ -33,7 +33,7 @@ public class BookServiceImpl implements BookService {
     }
 
     /**
-     * @return
+     * @return list of BootDTO
      */
     @Override
     public List<BookDTO> getAllBooks() {
@@ -45,7 +45,7 @@ public class BookServiceImpl implements BookService {
 
     /**
      * @param bookDto
-     * @return
+     * @return BootDTO
      */
     @Override
     public BookDTO createBook(BookDTO bookDto) {
@@ -96,7 +96,7 @@ public class BookServiceImpl implements BookService {
 
     /**
      * @param authorName
-     * @return
+     * @return List of BootDTO
      */
     @Override
     public List<BookDTO> getBooksByAuthor(String authorName) {
